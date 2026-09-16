@@ -4,4 +4,4 @@ Welcome to the test page
 
 ## Explains how to do y
 
-[[welcome]]
+[[Home]]
